@@ -99,7 +99,7 @@
 - 16 EDF cell images and 945 synthetic images.
 
 
-### [SIPaKMeD](https://www.cs.uoi.gr/~marina/sipakmed.html)
+### [SIPaKMeD](https://www.cs.uoi.gr/~marina/sipakmed.html) or [SIPaKMeDatRoboflow]([https://www.cs.uoi.gr/~marina/sipakmed.html](https://universe.roboflow.com/sipakmed))
 > Marina E. Plissiti, Panagiotis Dimitrakopoulos, Giorgos Sfikas, Christophoros Nikou, Olga Krikoni, Antonia Charchanti, SIPAKMED: A new dataset for feature and image based classification of normal and pathological cervical cells in Pap smear images, IEEE International Conference on Image Processing (ICIP) 2018, Athens, Greece, 7-10 October 2018. 
 
 - **Cervical Cancer**
@@ -177,6 +177,9 @@
 
 #### [BMT](https://www.synapse.org/Synapse:syn55259257/wiki/629294)
 > https://doi.org/10.7303/syn55259257
+
+### [Harlev Dataset](https://universe.roboflow.com/datadetector/herlev_dataset/dataset/1) or [Harlev Dataset Kaggle](https://www.kaggle.com/datasets/yuvrajsinhachowdhury/herlev-dataset)
+> https://orbit.dtu.dk/en/publications/pap-smear-benchmark-data-for-pattern-classification/
 
 #### [2018 Data Science Bowl](https://www.kaggle.com/competitions/data-science-bowl-2018/data)
 
